@@ -1,0 +1,12 @@
+{
+  "firstName": "Ivan",
+  "lastName": "Ivankov",
+  "companyEmail": "ivan.ivan@gmail.com",
+  "password": "psswd12345",
+
+  "ivalidEmail1": "testexample.com",
+  "ivalidEmail2": "test@",
+  "ivalidEmail3": "@example.com",
+  "ivalidEmail4": "test@example",
+  "ivalidEmail5": "test@@example.com"
+}
