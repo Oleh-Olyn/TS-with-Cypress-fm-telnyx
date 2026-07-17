@@ -4,6 +4,7 @@ module.exports = defineConfig({
   allowCypressEnv: false,
 
   e2e: {
+    supportFile: false,
     baseUrl: "https://telnyx.com/",
     specPattern: "cypress/e2e/**/*cy.js",
     projectId: "kec4yx",
@@ -11,8 +12,6 @@ module.exports = defineConfig({
     video: false,
     screenshotOnRunFailure: true,
 
-    setupNodeEvents(on, config) {
-      // implement node event listeners here
-    },
+    setupNodeEvents(on, config) {},
   },
 });
