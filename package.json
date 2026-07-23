@@ -1,5 +1,6 @@
 {
   "scripts": {
+    "start": "...",
     "cy:chrome": "cypress run --browser chrome --config-file cypress.chrome.config.js",
     "cy:edge": "cypress run --browser edge --config-file cypress.edge.config.js"
   },
