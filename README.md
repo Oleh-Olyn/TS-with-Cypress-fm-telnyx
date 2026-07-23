@@ -20,7 +20,7 @@ Before running the project locally, install:
 ## Steps to install
 
 Clone repository:
-git clone https://github.com/Oleh-Olyn/TS-with-Cypress-fm-telnyx.git
+git clone https://github.com/Oleh-Olyn/TS-with-Cypress-fm-telnyx.git \
 Navigate to project:
 cd TS-with-Cypress-fm-telnyx
 Install dependencies:
